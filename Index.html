@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TradeSim</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<div class="balance-card">
+
+<div class="balance-title">
+Portefeuille
+</div>
+
+<div id="balance" class="balance">
+9 693,31 €
+</div>
+
+<div id="profit" class="profit">
++847,26 €
+</div>
+
+</div>
+
+</div>
+
+<canvas id="graph" height="220"></canvas>
+
+<div class="actions">
+
+<button id="buy" class="buy">
+ACHETER
+</button>
+
+<button id="sell" class="sell">
+VENDRE
+</button>
+
+</div>
+
+<div class="positions">
+
+<div class="position">
+
+<div>
+<div class="coin">
+Bitcoin
+</div>
+<div>BTC/USD</div>
+</div>
+
+<div class="green">
++412 €
+</div>
+
+</div>
+
+<div class="position">
+
+<div>
+<div class="coin">
+Ethereum
+</div>
+<div>ETH/USD</div>
+</div>
+
+<div class="red">
+−94 €
+</div>
+
+</div>
+
+</div>
+
+<div id="history" class="history">
+
+</div>
+
+</div>
+
+<div class="navbar">
+
+<div class="nav-item active">
+Accueil
+</div>
+
+<div class="nav-item">
+Trading
+</div>
+
+<div class="nav-item">
+Historique
+</div>
+
+<div class="nav-item">
+Rég i
